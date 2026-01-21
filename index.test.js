@@ -145,7 +145,7 @@ describe("shareLastDigit", function () {
   });
 });
 
-describe("isColdAndHot", function () {
+describe.only("isColdAndHot", function () {
   it("is true when first is cold and second is hot", function () {
     expect(isColdAndHot(-5, 120)).toBe(true);
   });

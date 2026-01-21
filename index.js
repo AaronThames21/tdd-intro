@@ -13,6 +13,12 @@
  */
 export function sumDouble(num1, num2) {
   /* TODO */
+  const sum = num1 + num2;
+
+  if (num1 === num2) {
+    return sum * 2;
+  }
+  return sum;
 }
 
 /**
@@ -29,6 +35,7 @@ export function sumDouble(num1, num2) {
  */
 export function makes10(num1, num2) {
   /* TODO */
+  return num1 === 10 || num2 === 10 || num1 + num2 === 10;
 }
 
 /**
@@ -47,6 +54,7 @@ export function makes10(num1, num2) {
  */
 export function near100(n, distance) {
   /* TODO */
+  return Math.abs(n - 100) <= distance;
 }
 
 /**
@@ -64,6 +72,7 @@ export function near100(n, distance) {
  */
 export function isMultiple35(n) {
   /* TODO */
+  return n % 3 === 0 || n % 5 === 0;
 }
 
 /**
@@ -82,6 +91,11 @@ export function isMultiple35(n) {
  */
 export function shareLastDigit(num1, num2) {
   /* TODO */
+  if (num1 % 10 === num2 % 10) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
@@ -99,6 +113,13 @@ export function shareLastDigit(num1, num2) {
  */
 export function isColdAndHot(temp1, temp2) {
   /* TODO */
+  if (temp1 < 0 && temp2 > 100) {
+    return true;
+  } else if (temp2 < 0 && temp1 > 100) {
+    return true;
+  } else {
+    return false;
+  }
 }
 
 /**
